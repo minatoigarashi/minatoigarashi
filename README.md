@@ -70,6 +70,7 @@
 
 #### 🌟 Highlighted Projects
 - 🏡 **[WELCOME STAY](https://welcome-stay-lp.com/)**: Self-developed accommodation booking service, connecting unique stays with travelers
+- 🏠 **[MINPAKU SALON](https://www.minpakusalon.com/)**: Community platform supporting successful vacation rental operations (Member-only content)
 </td>
 </tr>
 </table>
