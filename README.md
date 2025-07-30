@@ -71,6 +71,7 @@
 #### 🌟 Highlighted Projects
 - 🏡 **[WELCOME STAY](https://welcome-stay-lp.com/)**: Self-developed accommodation booking service, connecting unique stays with travelers
 - 🏠 **[MINPAKU SALON](https://www.minpakusalon.com/)**: Community platform supporting successful vacation rental operations (Member-only content)
+- ☕ **[CAFE/BAR SOLA](https://www.cafebar-sola.com/)**: Cozy cafe & bar at the foot of Tokyo Skytree, offering artisanal drinks and handcrafted atmosphere
 </td>
 </tr>
 </table>
