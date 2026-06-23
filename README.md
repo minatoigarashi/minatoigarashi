@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4A90E2&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Minato+Igarashi;Software+Engineer+from+Japan+%F0%9F%87%AF%F0%9F%87%B5;7%2B+Years+of+Coding+Experience" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4A90E2&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Minato+Igarashi;Software+Engineer+from+Japan+%F0%9F%87%AF%F0%9F%87%B5;9%2B+Years+of+Coding+Experience" alt="Typing SVG" />
   <p align="center">
     <img src="https://komarev.com/ghpvc/?username=minatoigarashi&label=Profile%20views&color=0e75b6&style=flat" alt="minatoigarashi">
     <img src="https://img.shields.io/github/followers/minatoigarashi?label=Followers&style=social" alt="followers">
