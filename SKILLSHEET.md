@@ -2,8 +2,9 @@
 
 最終更新：2026/12/14（元のスキルシート `Skillsheet1_五十嵐港.xls` と同内容をMarkdown化したもの）
 
-- 氏名：五十嵐 港（いがらし みなと）／ 29歳 ／ 千葉県在住
+- 氏名：五十嵐 港（いがらし みなと）／ 千葉県在住
 - 所属：株式会社シンセアルファ 代表取締役
+- GitHub：https://github.com/minatoigarashi ／ LinkedIn：https://www.linkedin.com/in/minato-igarashi/ ／ 会社：https://synthalpha.co.jp/
 - 経験：エンジニア歴 約8年（2018年〜）。BtoBシステム開発、CTOとしての新規事業立ち上げ、PM／PdM／FDE、会社経営
 - 担当可能工程：要件定義・調査分析から、基本設計、詳細設計、製造、テスト、導入・運用保守まで一貫して対応
 
