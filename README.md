@@ -1,16 +1,14 @@
 ## 五十嵐 港 / Minato Igarashi
 
+*Luck is what happens when preparation meets opportunity.*
+
 株式会社シンセアルファ 代表取締役 ・ Forward Deployed Engineer
 
-要件が固まっていない段階から現場に入り、関係者と一緒に何を作るかを決めて、最後は自分で手を動かして作るエンジニアです。BtoBのシステム開発から始め、英語教材アプリの会社でCTOを務めたあと、2024年に独立しました。作ったものが事業として成果を出すことを、仕事のゴールにしています。
+- AI・Webサービスの企画から開発・運用まで担当（フルスタック ／ PM・PdM）
+- 英語教材アプリの会社でCTOとして、開発チームとプロダクトを立ち上げ
+- 独立後は、オンラインスクール（有料会員4万人規模）のAI学習プラットフォームでAX/DXチームをリード
 
 **[職務経歴・スキルシートを見る →](https://minatoigarashi.github.io/)**
-
-### 今の主な仕事
-
-- 株式会社SHIFT AIのAI学習プラットフォーム開発（AX/DXチームのリード）
-- 民間学童の立ち上げ・運営支援（収支計画、KGI/KPI設計）
-- 宿泊者名簿管理サービス「[WELCOME STAY](https://welcome-stay-lp.com/)」の開発・運営（共同事業）
 
 ### よく使う技術
 
