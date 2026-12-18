@@ -49,7 +49,7 @@
 
 2022年末からは英語教材アプリの会社でCTOになりました。開発チームの組成と採用、プロダクトのビジョンとロードマップ、予算管理まで担当し、就業規則や給与制度、経理・契約まわりまで手を出したので、エンジニアというより事業側の人間として働いた期間です。
 
-2024年にシンセアルファ（当時はMistesLabs）を立ち上げてからは、AIの実装やRAGを使った社内ナレッジ検索、ゲームBGMの自動生成（東京ゲームショウ2025で実機展示）、特別支援学校向けのAI文書作成支援など、業種の違う案件を並行して担当してきました。
+2024年にシンセアルファ（当時はMistesLabs）を立ち上げてからは、AIの実装やRAGを使った社内ナレッジ検索、ゲームBGMの自動生成（大規模ゲーム展示会で実機展示）、特別支援学校向けのAI文書作成支援など、業種の違う案件を並行して担当してきました。
 
 ## スキル
 
@@ -80,7 +80,7 @@
 | 2025/07 〜 2026/09 | AIトップラインジェネレーターの企画・開発 | PMO／PG | TypeScript/React、Python、GCP、AWS |
 | 2025/09 〜 2026/09 | AIアバター音声対話アプリケーションの開発 | PG | TypeScript/React、Firebase、GCP、Vercel |
 | 2025/10 〜 2026/02 | 特別支援学校向けAI文書作成支援システムの開発 | PG | Python/FastAPI、TypeScript/Next.js、Azure、Terraform |
-| 2025/07 〜 2025/12 | ゲームBGM自動生成アプリケーションの開発（東京ゲームショウ2025展示） | PG | Python/FastAPI、Alpine.js、Railway、Vercel |
+| 2025/07 〜 2025/12 | ゲームBGM自動生成アプリケーションの開発（大規模ゲーム展示会で実機展示） | PG | Python/FastAPI、Alpine.js、Railway、Vercel |
 | 2025/03 〜 2025/12 | 民泊サロンプラットフォーム「MINPAKU SALON」の開発 | PG | Python/FastAPI、TypeScript/Next.js、Vercel、Supabase |
 | 2024/06 〜 2025/08 | RAGによるAIアドバイザーシステムの構築 | PdM／PG | Python、Azure OpenAI |
 | 2024/06 〜 2025/06 | パーキングシステム開発 | PG | Python/Django、TypeScript/Next.js、Angular、AWS、GCP |
