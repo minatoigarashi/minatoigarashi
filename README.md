@@ -1,78 +1,104 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4A90E2&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Minato+Igarashi;Software+Engineer+from+Japan+%F0%9F%87%AF%F0%9F%87%B5;9%2B+Years+of+Coding+Experience" alt="Typing SVG" />
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=minatoigarashi&label=Profile%20views&color=0e75b6&style=flat" alt="minatoigarashi">
-    <img src="https://img.shields.io/github/followers/minatoigarashi?label=Followers&style=social" alt="followers">
-  </p>
-</div>
+<!-- GitHub プロフィール用。[要記入] だけ本人の言葉に差し替えてください。それ以外は素材（スキルシート／LinkedIn／会社サイト／本人の記事）から起こしています。 -->
 
-<table>
-<tr>
-<td valign="top" width="50%">
+# 五十嵐 港
 
-#### 🚀 About Me
-- 🔭 Focused on **Web Development & Digital Innovation**
-- 🌱 Currently expanding **Cloud Infrastructure & Service Development**
-- 💡 Passionate about **Creating Impactful Digital Solutions**
-- 🚀 Running **Welcome Stay Booking Platform**
+千葉で株式会社シンセアルファという小さな開発会社を経営しています。エンジニアとしては8年目です。
 
-#### 🛠️ Workspace
-- 💻 MacBook
-- 🖥️ Windows
-- ⌨️ Mechanical Keyboard Enthusiast
-- 📝 VSCode
+もともとはBtoBのシステム開発から始めて、途中で英語教材アプリの会社でCTOをやり、2024年に独立して今の会社を作りました。肩書きを一つに絞るのが難しくて、案件によって開発者だったり、PMだったり、プロダクト側の人間だったりします。最近はFDE（Forward Deployed Engineer）と名乗ることが多いです。現場に入って、要件が固まっていないところから一緒に考えて、最後は自分で手を動かして作る、という働き方が一番しっくりきています。
 
-#### 🤝 Connect with me
-<p>
-  <a href="https://www.linkedin.com/in/minato-igarashi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:m.igarashi0307@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-</td>
-<td valign="top" width="50%">
+[会社サイト](https://synthalpha.co.jp/) / [LinkedIn](https://www.linkedin.com/in/minato-igarashi/) / [開発実績](https://synthalpha.co.jp/portfolio)
 
-#### 💻 Tech Stack
-<details open>
-  <summary><b>Frontend</b></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-</details>
+## 今やっていること
 
-<details open>
-  <summary><b>Backend</b></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-</details>
+受託の開発だけではなく、経営の相談に近い仕事も増えてきました。同時に走っているものを並べるとこんな感じです。
 
-<details open>
-  <summary><b>Database & DevOps</b></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure"/>
-</details>
+**オンラインスクールのAIまわり（2026年2月〜）**
+会員が4万人を超えるオンラインスクールで、AX/DXチームのリードをしています。会員サイトのリプレースは、フロントエンドからインフラ、ユーザーデータの移行までほぼ一人でやりました。今はAIメンターBotの運用、CSの問い合わせに一次対応するRAGの改善、BigQueryとBQMLで作った退会予測モデルの精度確認などを続けています。エンジニアの採用もこの案件で担当していて、求人を書いて面接にも出ています。
 
-<details open>
-  <summary><b>Tools</b></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-</details>
+**民間学童の立ち上げ支援（2026年10月〜）**
+これはコードを書く仕事ではありません。新しく開校した民間学童で、収支計画の前提を洗い直したり、月ごとの目標をKGI/KPIに落として毎週数字を追えるようにしたり、教室長との定例を回したりしています。チラシ配布や学校への挨拶といった集客施策も、やったらやりっぱなしにせず効果を測るところまで設計しました。議事録や資料作りには生成AIを使っていて、運営側の作業自体を減らすことも含めて支援しています。
 
-#### 🌟 Highlighted Projects
-- 🏡 **[WELCOME STAY](https://welcome-stay-lp.com/)**: Self-developed accommodation booking service, connecting unique stays with travelers
-- 🏠 **[MINPAKU SALON](https://www.minpakusalon.com/)**: Community platform supporting successful vacation rental operations (Member-only content)
-- ☕ **[SORA IE CAFE -TOKYO-](https://www.soraiecafe.com/)**: Cozy cafe & bar at the foot of Tokyo Skytree, offering artisanal drinks and handcrafted atmosphere
-</td>
-</tr>
-</table>
+**民泊管理の「WELCOME STAY」（2024年4月〜）**
+宿泊施設の情報と宿泊者名簿を管理するサービスで、共同事業として開発と運営を続けています。Stripeのサブスクリプション課金、請求書の自動発行、Airbnbから届く予約メールをIMAPで取り込んで自動登録する仕組みなど、民泊運営の手作業を減らす機能が中心です。
 
+**不動産の投資価値分析（2025年10月〜）**
+物件の投資価値を分析するWebサービスを自社で開発しています。国土交通省のAPIや全国地価マップ、地価公示・相続税路線価・固定資産税路線価といった複数の公的価格を突き合わせて土地の評価額を出す仕組みで、土地と建物の価値を分離するアルゴリズムも自前で組んでいます。
+
+**その他、並行しているもの**
+大手企業向けのAIアバター音声対話アプリ（OpenAI Realtime APIとWebRTCで、低遅延の対話と対話人格の切り替えを実装）や、大手メーカー向けにAIの品質評価の仕組みとPoC環境を作る仕事も続いています。受託が中心なので、クライアント名やコードを表に出せないものが多いです。公開できる実績は[会社サイトの開発実績](https://synthalpha.co.jp/portfolio)にまとめています。
+
+**会社の外で作っているもの**
+愛犬との散歩や思い出を地図に残すアプリ「Wantale」を個人で開発しています。「散歩の記録」ではなく「思い出を残す」ためのアプリで、虹の橋を渡った後も開けるものにしたくて作り始めました。
+あとは、情報処理安全確保支援士の資格取得に向けて、自分の勉強用に対話型の学習アプリを作っています。第一ユーザーは自分です。作りながら勉強すると覚えるので。
+
+仕事で得た知見は記事にも書いていて、「なぜAI導入は成果が出ないのか」「AIの出力をどう評価するか（評価駆動開発やHITL）」「AI時代にエンジニアの価値はどこにあるか」といったテーマで10本ほどまとめています。
+
+## 大事にしていること
+
+コードを書くこと自体はゴールではないと思っています。作ったものが事業として成果を出すかどうかがゴールで、技術はそのための手段です。これは会社を作るときにそのまま経営方針にしました。
+
+実務で一番得意なのは、要件が曖昧な状態から始める仕事です。「何かAIでできないか」という相談の段階で呼ばれることが多く、関係者と話しながら論点を整理して、何を作るか・作らないかを決めて、そこから技術に落としていきます。逆に、仕様が完全に固まっていて手を動かすだけの仕事は、あまり向いていないと思います。
+
+進め方としては、大きく作り込んでから出すよりも、小さく作って使ってもらい、数字を見て直していく方が性に合っています。会員サイトのリプレースも学童のKPI設計も、最初から完璧な計画を立てるのではなく、前提が崩れたら見直す基準まで含めて決める、という進め方をしました。
+
+## これまで
+
+2018年にシステム開発会社に入り、保証会社のBtoBシステム開発を担当しました。並行して行政機関のPC入れ替えプロジェクトにも入り、全国約50か所・80台ほどの端末展開を担当したときに、手作業で進めるのが非効率だったのでExcel VBAのツールを自分で提案して作り、想定より早く終わらせたことがあります。この頃から「言われた作業をこなすより、進め方自体を作った方が早い」と思うようになりました。
+
+その後、保証会社の社内IT化支援でRPAやVBAの自動化提案をしたり、自動車整備の業務システムで難航していたデータ移行の体制改善を提案したりと、開発と業務改善の間を行き来しました。
+
+2022年からは英語教材アプリの会社でCTOになりました。開発チームの組成と採用、プロダクトのビジョンとロードマップ、予算管理まで担当し、就業規則や給与制度、経理・契約まわりまで手を出したので、エンジニアというより事業側の人間として働いた期間です。
+
+2024年にシンセアルファ（当時はMistesLabs）を立ち上げてからは、AIの実装やRAGを使った社内ナレッジ検索、ゲームBGMの自動生成（東京ゲームショウ2025で実機展示）、特別支援学校向けのAI文書作成支援など、業種の違う案件を並行して担当してきました。
+
+## スキル
+
+普段書くのはPythonとTypeScriptです。フレームワークはNext.jsとFastAPIが中心で、クラウドは案件によってAzure、AWS、GCPを使い分けています。データまわりではBigQuery、GA4、Athenaを触ることが多く、AIまわりはRAGの構成や評価の仕組みを作る仕事が増えています。インフラはTerraformで書くことが多いです。
+
+◎＝主力として設計から実装まで対応可能 ／ 〇＝実務経験あり
+
+| 分類 | ◎ 主力 | 〇 実務経験 |
+|---|---|---|
+| 言語 | HTML/CSS、PHP、TypeScript、Python、Shell、SQL | Java、Ruby、VB、Excel VBA、Access VBA |
+| フレームワーク | Angular、React、Next.js、Laravel、FastAPI、Django | Spring Boot、Ruby on Rails |
+| DB | MySQL、SQL Server、PostgreSQL | Oracle、SQLite、MongoDB |
+| OS | Windows、macOS | Unix、iOS、Android |
+| クラウド・その他 | AWS、Azure、GCP、Firebase、Supabase、Vercel、Docker、Git、Terraform、Figma、UiPath、Jira／Confluence | ― |
+
+技術以外では、PM／PdM／PMOとしてのプロジェクト推進、要件定義・KGI/KPI設計などの上流工程、エンジニア採用（求人作成・面接）、データ分析基盤の設計、RAG・AIエージェントの評価設計（HITL／評価駆動開発）も担当しています。
+
+## 経歴（概要）
+
+| 期間 | 業務 | 役割 | 主な技術 |
+|---|---|---|---|
+| 2026/10 〜 現在 | 民間学童の立ち上げ・運営支援 | 運営支援 | Excel、Python |
+| 2026/02 〜 現在 | AI学習プラットフォームの企画・開発（会員数40,000人超） | リード／FDE | TypeScript/Next.js、Python、GCP、Terraform |
+| 2024/04 〜 現在 | 民泊施設管理プラットフォーム「WELCOME STAY」の開発・運営 | PG | Python/FastAPI、TypeScript/Next.js、Azure |
+| 2025/10 〜 現在 | 不動産投資価値分析Webサービスの開発 | PG | Python/FastAPI、Alpine.js、Azure |
+| 2025/07 〜 2026/09 | AIトップラインジェネレーターの企画・開発 | PMO／PG | TypeScript/React、Python、GCP、AWS |
+| 2025/09 〜 2026/09 | AIアバター音声対話アプリケーションの開発 | PG | TypeScript/React、Firebase、GCP、Vercel |
+| 2025/10 〜 2026/02 | 特別支援学校向けAI文書作成支援システムの開発 | PG | Python/FastAPI、TypeScript/Next.js、Azure、Terraform |
+| 2025/07 〜 2025/12 | ゲームBGM自動生成アプリケーションの開発（東京ゲームショウ2025展示） | PG | Python/FastAPI、Alpine.js、Railway、Vercel |
+| 2025/03 〜 2025/12 | 民泊サロンプラットフォーム「MINPAKU SALON」の開発 | PG | Python/FastAPI、TypeScript/Next.js、Vercel、Supabase |
+| 2024/06 〜 2025/08 | RAGによるAIアドバイザーシステムの構築 | PdM／PG | Python、Azure OpenAI |
+| 2024/06 〜 2025/06 | パーキングシステム開発 | PG | Python/Django、TypeScript/Next.js、Angular、AWS、GCP |
+| 2022/12 〜 2024/09 | 英語教材アプリ開発（動画・音声認識、iOS／Android） | CTO | Python/FastAPI、TypeScript/React、Firebase、Azure |
+| 2022/09 〜 2023/02 | 自動車整備業務支援システムの開発 | PG | Java/Spring、TypeScript/Angular、GCP |
+| 2021/05 〜 2022/08 | 保証会社における社内IT化・業務改善支援 | PG | UiPath、Excel VBA、Access VBA、SQL |
+| 2020/05 〜 2021/04 | 保証会社向けBtoBシステムの開発 | PG | PHP/Laravel、TypeScript/Angular、SQL Server、AWS |
+| 2020/02 〜 2020/04 | 行政機関向けPCキッティング・展開（約50拠点・80台） | PL／作業者 | Excel VBA、Shell |
+| 2020/02 〜 2020/03 | 行政機関向けPC適用バッチの作成 | PG | Shell |
+| 2020/02 | 行政機関向けデータ管理システムの改修 | PG | VB.NET、PostgreSQL |
+| 2018/08 〜 2020/01 | 保証会社向けBtoBシステムの開発 | PG | PHP/Laravel、TypeScript/Angular、SQL Server、AWS |
+
+各案件の業務内容・実績・担当工程まで含めた詳細は [SKILLSHEET.md](./SKILLSHEET.md) にまとめています。スキルシートとしてそのまま使える形にしてあります。
+
+公開しているサービスとしては、[WELCOME STAY](https://welcome-stay-lp.com/)（民泊・宿泊の予約管理）と [MINPAKU SALON](https://www.minpakusalon.com/)（民泊事業者向け会員制コミュニティ）があります。
+
+## 仕事の外
+
+<!-- [要記入] 趣味や休日の過ごし方を、本人の言葉で2〜3行。ここだけは素材から作れないので空けています。 -->
+
+## 連絡先
+
+「何を作ればいいか分からない」という段階の相談が一番得意です。開発の依頼でも、壁打ちでも構いません。[LinkedIn](https://www.linkedin.com/in/minato-igarashi/)か、[会社サイトのお問い合わせ](https://synthalpha.co.jp/contact)、メール（m.igarashi0307@gmail.com）から連絡をもらえれば返信します。
