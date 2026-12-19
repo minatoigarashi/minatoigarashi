@@ -20,4 +20,4 @@ Python / TypeScript / Next.js / FastAPI / Azure / GCP / AWS / Docker / Terraform
 
 ### 連絡先
 
-[会社サイト](https://synthalpha.co.jp/) ・ [LinkedIn](https://www.linkedin.com/in/minato-igarashi/) ・ m.igarashi0307@gmail.com
+[会社サイト](https://synthalpha.co.jp/) ・ [LinkedIn](https://www.linkedin.com/in/minato-igarashi/) ・ minato_igarashi@synthalpha.co.jp
