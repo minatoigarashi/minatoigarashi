@@ -2,7 +2,7 @@
 
 *Luck is what happens when preparation meets opportunity.*
 
-株式会社シンセアルファ 代表取締役 ・ Forward Deployed Engineer
+Software Engineer
 
 - AI・Webサービスの企画から開発・運用まで担当（フルスタック ／ PM・PdM）
 - 英語教材アプリの会社でCTOとして、開発チームとプロダクトを立ち上げ
